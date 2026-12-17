@@ -9,7 +9,7 @@ INSTANCE_DIR = BASE_DIR / "instance"
 
 
 class Config:
-    SECRET_KEY = os.environ.get("SECRET_KEY", "ezapu-clave-de-desarrollo")
+    SECRET_KEY = os.environ["SECRET_KEY"]
     DATABASE = os.environ.get("EZAPU_DB", str(BASE_DIR / "ezapu.db"))
     AUTH_DATABASE = os.environ.get("EZAPU_AUTH_DB", str(INSTANCE_DIR / "auth.db"))
     USER_DATA_DIR = os.environ.get("EZAPU_USER_DATA", str(INSTANCE_DIR / "usuarios"))
